@@ -1,5 +1,5 @@
 ## Motivation
-Damit Batterien sinnvoll bertrieben werden können im Zusammspiel mit Panels und Wechselrichter, muss der aktuelle Stromsaldo berücksichtigt werden.
+Damit Batterien sinnvoll betrieben werden können im Zusammspiel mit Panels und Wechselrichter, muss der aktuelle Stromsaldo berücksichtigt werden.
 Der online Stromsaldo kann mit unterschiedlichen Geräten bereitgestellt werden.
 Ein weit verbreitetes Messgerät ist der Shelly Pro 3EM. </br></br>
 Zumindest meine Marstek Venus E Batterie kann den Shelly verwenden, um zwischen Laden und Entladen zu entscheiden.
